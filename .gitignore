@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# KiCad backups and lock/cache files
+*-backups/
+*.bak
+*.lck
+fp-info-cache
+*-cache.lib
+*-rescue.lib
+*.kicad_prl
+
+# Number/Excel temp files
+~$*
+
