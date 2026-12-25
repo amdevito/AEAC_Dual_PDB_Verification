@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "AEAC_PDB") (type "KiCad") (uri "/Users/a.m.devito/spaceZ/AEAC_Dual_PDB_Verification/schematic/libs/AEAC_PDB.pretty") (options "") (descr ""))
+)
