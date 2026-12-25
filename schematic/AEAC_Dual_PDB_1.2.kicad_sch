@@ -2082,6 +2082,12 @@
 		(uuid "0e00ebfd-4130-42ba-810b-611bb5b98100")
 	)
 	(junction
+		(at 259.08 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "112d85e5-f1fb-45b2-babf-c2d1143cca2e")
+	)
+	(junction
 		(at 143.51 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2092,6 +2098,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "19655114-055e-419f-a7ad-eef798bff6bf")
+	)
+	(junction
+		(at 259.08 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "355dad1b-4d85-4c71-8ce9-798a038aa452")
 	)
 	(junction
 		(at 184.15 41.91)
@@ -2372,6 +2384,16 @@
 			(type default)
 		)
 		(uuid "0232fba3-1b73-4305-a87d-79b6d349d9b9")
+	)
+	(wire
+		(pts
+			(xy 259.08 153.67) (xy 259.08 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "024acd14-e546-4cd2-a3dd-aff6081d8271")
 	)
 	(wire
 		(pts
@@ -3205,6 +3227,16 @@
 	)
 	(wire
 		(pts
+			(xy 259.08 158.75) (xy 259.08 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b866ff42-0172-4587-b2b7-cd2c9512df71")
+	)
+	(wire
+		(pts
 			(xy 115.57 63.5) (xy 140.97 63.5)
 		)
 		(stroke
@@ -3382,6 +3414,16 @@
 			(type default)
 		)
 		(uuid "e3dd88af-687e-486a-bc0b-afe96f2ce773")
+	)
+	(wire
+		(pts
+			(xy 259.08 125.73) (xy 259.08 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e40f03da-392f-4779-b8a3-19652eb8d1d3")
 	)
 	(wire
 		(pts
@@ -3615,7 +3657,7 @@
 	)
 	(global_label "ADC_VOLTAGE_R"
 		(shape input)
-		(at 259.08 149.86 180)
+		(at 259.08 158.75 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3625,7 +3667,7 @@
 		)
 		(uuid "04b21fee-ff20-4b46-ad21-077d6ccd0878")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.3386 149.86 0)
+			(at 241.3386 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3735,7 +3777,7 @@
 	)
 	(global_label "ADC_VOLTAGE_L"
 		(shape input)
-		(at 259.08 137.16 180)
+		(at 259.08 134.62 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3745,7 +3787,7 @@
 		)
 		(uuid "aff71aeb-27a8-4abd-af26-76b5788f70c1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.5805 137.16 0)
+			(at 241.5805 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3895,21 +3937,20 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "04ac4bbc-c7c2-4411-94cf-ad864dac37cd")
 		(property "Reference" "TP4"
-			(at 261.62 145.2879 0)
+			(at 256.032 149.606 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 261.62 147.8279 0)
+			(at 247.396 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4627,6 +4668,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 262.89 129.54 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21a015b4-5183-4ecf-9169-5faad886f34b")
+		(property "Reference" "C_ADC_L1"
+			(at 268.224 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 268.224 127.508 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 259.08 130.5052 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 262.89 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fd01ab20-cda5-48ee-addf-003679335cb7")
+		)
+		(pin "1"
+			(uuid "12a99376-5b95-4a7a-9b8f-0e3880e6f327")
+		)
+		(instances
+			(project "AEAC_Dual_PDB_1.2"
+				(path "/74bfcbbe-5910-4ea1-a2e6-effdfc7153ae"
+					(reference "C_ADC_L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 140.97 57.15 0)
 		(unit 1)
@@ -4649,7 +4769,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "100kΩ"
 			(at 143.51 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6389,6 +6509,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 266.7 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "71ba44df-4799-453f-b790-170634dd3ac4")
+		(property "Reference" "#PWR023"
+			(at 266.7 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 266.7 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 266.7 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ac9a2b9-f48e-452a-be48-d42106e5fded")
+		)
+		(instances
+			(project "AEAC_Dual_PDB_1.2"
+				(path "/74bfcbbe-5910-4ea1-a2e6-effdfc7153ae"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 95.25 95.25 0)
 		(unit 1)
 		(body_style 1)
@@ -6570,7 +6768,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "100kΩ"
 			(at 134.62 177.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7279,7 +7477,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 259.08 137.16 0)
+		(at 259.08 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7287,32 +7485,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a3d7dbba-3204-471a-98b9-aeabce0cd5ac")
 		(property "Reference" "TP3"
-			(at 261.62 132.5879 0)
+			(at 256.54 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 261.62 135.1279 0)
+			(at 256.54 122.682 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
-			(at 264.16 137.16 0)
+			(at 264.16 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7323,7 +7520,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 264.16 137.16 0)
+			(at 264.16 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7334,7 +7531,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 259.08 137.16 0)
+			(at 259.08 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7535,7 +7732,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10kΩ"
 			(at 60.96 187.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7751,6 +7948,85 @@
 			(project "AEAC_Dual_PDB_1.2"
 				(path "/74bfcbbe-5910-4ea1-a2e6-effdfc7153ae"
 					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 262.89 153.67 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "af4300a5-6abe-4621-a65c-3f4bfbccd055")
+		(property "Reference" "C_ADC_R1"
+			(at 268.224 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 268.224 151.638 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 259.08 154.6352 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 262.89 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1360625a-6321-41ae-ace7-45d7c50c1ff3")
+		)
+		(pin "1"
+			(uuid "247f6c31-38f6-4dc7-932f-4be1611dc499")
+		)
+		(instances
+			(project "AEAC_Dual_PDB_1.2"
+				(path "/74bfcbbe-5910-4ea1-a2e6-effdfc7153ae"
+					(reference "C_ADC_R1")
 					(unit 1)
 				)
 			)
@@ -8817,6 +9093,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 266.7 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d04519b7-080b-4220-ad43-55684639d420")
+		(property "Reference" "#PWR02"
+			(at 266.7 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 266.7 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 266.7 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b493011e-bf09-4971-b73e-e735eb14d0ac")
+		)
+		(instances
+			(project "AEAC_Dual_PDB_1.2"
+				(path "/74bfcbbe-5910-4ea1-a2e6-effdfc7153ae"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 137.16 165.1 0)
 		(unit 1)
 		(body_style 1)
@@ -9801,7 +10155,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10kΩ"
 			(at 68.58 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
