@@ -2375,7 +2375,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 82.55) (xy 176.53 82.55)
+			(xy 146.05 82.55) (xy 161.29 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2395,7 +2395,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 95.25) (xy 139.7 97.79)
+			(xy 139.7 92.71) (xy 139.7 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2615,16 +2615,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 95.25) (xy 139.7 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39282902-8722-4af5-8927-95a4951603c2")
-	)
-	(wire
-		(pts
 			(xy 58.42 173.99) (xy 58.42 180.34)
 		)
 		(stroke
@@ -2795,7 +2785,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 97.79) (xy 139.7 97.79)
+			(xy 176.53 97.79) (xy 168.91 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2945,6 +2935,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 82.55) (xy 146.05 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cd168d2-dfba-4ad6-8395-62f54d4afce0")
+	)
+	(wire
+		(pts
 			(xy 133.35 149.86) (xy 139.7 149.86)
 		)
 		(stroke
@@ -3072,6 +3072,16 @@
 			(type default)
 		)
 		(uuid "a421959b-a65c-477f-94de-2bb08d282b32")
+	)
+	(wire
+		(pts
+			(xy 168.91 82.55) (xy 176.53 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5315772-dd71-41d8-a713-b2543ff4b06a")
 	)
 	(wire
 		(pts
@@ -3355,6 +3365,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 97.79) (xy 139.7 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e275eae4-1ede-434d-9f84-0f4d5fa3743c")
+	)
+	(wire
+		(pts
 			(xy 195.58 111.76) (xy 193.04 111.76)
 		)
 		(stroke
@@ -3455,7 +3475,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 82.55) (xy 146.05 92.71)
+			(xy 139.7 82.55) (xy 139.7 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3514,12 +3534,12 @@
 		(uuid "fc684b5a-bd07-4d62-b46a-de313ecb6b0e")
 	)
 	(label "VBAT_BUS_R"
-		(at 139.7 100.33 0)
+		(at 139.7 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "1820fe3e-c157-41a1-be54-dc555b33d4d0")
 	)
@@ -3584,12 +3604,12 @@
 		(uuid "bc44aa51-9fe5-489f-8b5d-92b401776857")
 	)
 	(label "VBAT_BUS_L"
-		(at 146.05 88.9 0)
+		(at 139.7 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ff9060ef-68de-47af-a657-e54faa45a5f9")
 	)
@@ -4280,6 +4300,85 @@
 			(project "AEAC_Dual_PDB_1.2"
 				(path "/74bfcbbe-5910-4ea1-a2e6-effdfc7153ae"
 					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 165.1 97.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "15075d52-4cf0-4701-bf4d-7522a8aa15a7")
+		(property "Reference" "J_TAP_FUSE_R1"
+			(at 165.1 93.218 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5A Slow-Blow"
+			(at 165.1 95.758 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(at 165.1 99.568 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 165.1 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7b96817b-09b9-45f6-be9a-f283f305a7be")
+		)
+		(pin "1"
+			(uuid "627994c0-040d-4b22-98f7-701997fdb595")
+		)
+		(instances
+			(project "AEAC_Dual_PDB_1.2"
+				(path "/74bfcbbe-5910-4ea1-a2e6-effdfc7153ae"
+					(reference "J_TAP_FUSE_R1")
 					(unit 1)
 				)
 			)
@@ -5404,6 +5503,85 @@
 			(project "AEAC_Dual_PDB_1.2"
 				(path "/74bfcbbe-5910-4ea1-a2e6-effdfc7153ae"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 165.1 82.55 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f1bd335-e1b2-4216-abce-2ff128ca0ff6")
+		(property "Reference" "J_TAP_FUSE_L1"
+			(at 165.1 77.978 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5A Slow-Blow"
+			(at 165.1 80.518 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(at 165.1 84.328 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 165.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18bbb1af-4d78-410c-bf35-206648f86b32")
+		)
+		(pin "2"
+			(uuid "1b82cae4-3d3f-4efa-82ce-69e583f8d944")
+		)
+		(instances
+			(project "AEAC_Dual_PDB_1.2"
+				(path "/74bfcbbe-5910-4ea1-a2e6-effdfc7153ae"
+					(reference "J_TAP_FUSE_L1")
 					(unit 1)
 				)
 			)
@@ -6958,7 +7136,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "XT30 Raw Tap (22.2V)"
 			(at 184.15 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6969,7 +7147,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
 			(at 181.61 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7418,7 +7596,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 151.13 92.71 0)
+		(at 134.62 92.71 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7426,10 +7604,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "aa0da944-a7f3-489f-92be-c531e6a1eafd")
 		(property "Reference" "J_BRIDGE1"
-			(at 153.67 92.7099 0)
+			(at 132.08 92.7101 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7440,7 +7617,7 @@
 			)
 		)
 		(property "Value" "10 AWG Bridge Pads"
-			(at 153.67 95.2499 0)
+			(at 132.08 90.1701 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7451,7 +7628,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 151.13 92.71 0)
+			(at 134.62 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7462,7 +7639,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 92.71 0)
+			(at 134.62 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7473,7 +7650,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 151.13 92.71 0)
+			(at 134.62 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7783,7 +7960,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "XT30 Raw Tap (22.2V)"
 			(at 184.15 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7794,7 +7971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
 			(at 181.61 97.79 0)
 			(hide yes)
 			(show_name no)
