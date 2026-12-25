@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/a.m.devito/Sync/ACTIVE/_1_YORKU/2026_2027/Semester1/spaceZ/schematic/schematicDesigns/AEAC_Dual_PDB/AEAC_Dual_PDB_1.2.kicad_sch")
-		(date "2026-12-23T21:51:58")
+		(date "2026-12-25T13:29:49")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -54,6 +54,114 @@
 		)
 	)
 	(components
+		(comp
+			(ref "ADC_TEMP_L1")
+			(value "Conn_01x02")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "AEAC_Dual_PDB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "AEAC_Dual_PDB_1.2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "61791b16-6fc7-421d-a665-054e09dd9e50")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "ADC_TEMP_R1")
+			(value "Conn_01x02")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "AEAC_Dual_PDB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "AEAC_Dual_PDB_1.2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d5093cb7-8883-4dab-9bae-133553fa8d6c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
 		(comp
 			(ref "C3")
 			(value "C")
@@ -634,6 +742,114 @@
 				(tstamps "/")
 			)
 			(tstamps "1ef7ec63-923f-4bbf-9712-081cbf0cb276")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_ADC_L1")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "AEAC_Dual_PDB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "AEAC_Dual_PDB_1.2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "21a015b4-5183-4ecf-9169-5faad886f34b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_ADC_R1")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "AEAC_Dual_PDB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "AEAC_Dual_PDB_1.2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "af4300a5-6abe-4621-a65c-3f4bfbccd055")
 			(units
 				(unit
 					(name "A")
@@ -1676,12 +1892,12 @@
 		)
 		(comp
 			(ref "J11")
-			(value "Conn_01x02")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(value "XT30 Raw Tap (22.2V)")
+			(footprint "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal")
 			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal")
 				(field
 					(name "Datasheet")
 				)
@@ -1730,12 +1946,12 @@
 		)
 		(comp
 			(ref "J12")
-			(value "Conn_01x02")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(value "XT30 Raw Tap (22.2V)")
+			(footprint "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal")
 			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal")
 				(field
 					(name "Datasheet")
 				)
@@ -1891,8 +2107,8 @@
 			)
 		)
 		(comp
-			(ref "J_TEMP_L1")
-			(value "Conn_01x02")
+			(ref "J_BRIDGE1")
+			(value "10 AWG Bridge Pads")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
 			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(fields
@@ -1929,7 +2145,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "61791b16-6fc7-421d-a665-054e09dd9e50")
+			(tstamps "aa0da944-a7f3-489f-92be-c531e6a1eafd")
 			(units
 				(unit
 					(name "A")
@@ -1945,23 +2161,131 @@
 			)
 		)
 		(comp
-			(ref "J_TEMP_R1")
-			(value "Conn_01x02")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
-			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(ref "J_TAP_FUSE_L1")
+			(value "5A Slow-Blow")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Fuse")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+					(name "Description") "Fuse")
+			)
+			(libsource
+				(lib "Device")
+				(part "Fuse")
+				(description "Fuse")
+			)
+			(property
+				(name "Sheetname")
+				(value "AEAC_Dual_PDB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "AEAC_Dual_PDB_1.2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "fuse")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*Fuse*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4f1bd335-e1b2-4216-abce-2ff128ca0ff6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J_TAP_FUSE_R1")
+			(value "5A Slow-Blow")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(description "Fuse")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Fuse")
+			)
+			(libsource
+				(lib "Device")
+				(part "Fuse")
+				(description "Fuse")
+			)
+			(property
+				(name "Sheetname")
+				(value "AEAC_Dual_PDB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "AEAC_Dual_PDB_1.2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "fuse")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*Fuse*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "15075d52-4cf0-4701-bf4d-7522a8aa15a7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J_TELEM1")
+			(value "Telemetry Patch Bay (8-pin)")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
+			(description "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			)
 			(libsource
 				(lib "Connector_Generic")
-				(part "Conn_01x02")
-				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+				(part "Conn_01x08")
+				(description "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			)
 			(property
 				(name "Sheetname")
@@ -1983,7 +2307,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "d5093cb7-8883-4dab-9bae-133553fa8d6c")
+			(tstamps "8c9044d8-5100-49d9-ad0b-3f03124763db")
 			(units
 				(unit
 					(name "A")
@@ -1993,6 +2317,24 @@
 						)
 						(pin
 							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
 						)
 					)
 				)
@@ -2000,7 +2342,7 @@
 		)
 		(comp
 			(ref "R1")
-			(value "R")
+			(value "100kΩ")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
@@ -2054,7 +2396,7 @@
 		)
 		(comp
 			(ref "R2")
-			(value "R")
+			(value "10kΩ")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
@@ -2108,7 +2450,7 @@
 		)
 		(comp
 			(ref "R3")
-			(value "R")
+			(value "100kΩ")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
@@ -2162,7 +2504,7 @@
 		)
 		(comp
 			(ref "R4")
-			(value "R")
+			(value "10kΩ")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(description "Resistor")
 			(fields
@@ -2200,6 +2542,114 @@
 				(tstamps "/")
 			)
 			(tstamps "aa0c6c83-04fd-4ca2-b279-4a66899f791b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_I2C_SCL1")
+			(value "4.7kΩ")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "AEAC_Dual_PDB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "AEAC_Dual_PDB_1.2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7e4b37af-7a76-4030-b3b5-d4f8c6df27a3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_I2C_SDA1")
+			(value "4.7kΩ")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "AEAC_Dual_PDB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "AEAC_Dual_PDB_1.2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b419bb04-a6cd-4411-9520-33254502c285")
 			(units
 				(unit
 					(name "A")
@@ -2329,6 +2779,114 @@
 						)
 						(pin
 							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_TEMP_L1")
+			(value "10kΩ")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "AEAC_Dual_PDB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "AEAC_Dual_PDB_1.2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b3b96be9-1f8d-4ff3-b6dd-eedbadd92d1e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_TEMP_R1")
+			(value "10kΩ")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "AEAC_Dual_PDB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "AEAC_Dual_PDB_1.2.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "93fce28f-783b-4e97-a88e-52fc337cb8d6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
 						)
 					)
 				)
@@ -2763,6 +3321,70 @@
 			)
 		)
 		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x08")
+			(description "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x08")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "Pin_8")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
 			(lib "Device")
 			(part "C")
 			(description "Unpolarized capacitor")
@@ -3087,6 +3709,32 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "J_TELEM1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_I2C_SCL1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_I2C_SDA1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_TEMP_L1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_TEMP_R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "U2")
 				(pin "6")
 				(pinfunction "VS_6")
@@ -3110,6 +3758,17 @@
 			(name "/SCL")
 			(class "Default")
 			(node
+				(ref "J_TELEM1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_I2C_SCL1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U2")
 				(pin "5")
 				(pinfunction "SCL_5")
@@ -3127,6 +3786,17 @@
 			(name "/SDA")
 			(class "Default")
 			(node
+				(ref "J_TELEM1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_I2C_SDA1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U2")
 				(pin "4")
 				(pinfunction "SDA_4")
@@ -3141,24 +3811,8 @@
 		)
 		(net
 			(code "4")
-			(name "/VBAT_BUS")
+			(name "/VBAT_BUS_L")
 			(class "Default")
-			(node
-				(ref "C15")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "D1")
-				(pin "1")
-				(pinfunction "A1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "F10")
-				(pin "1")
-				(pintype "passive")
-			)
 			(node
 				(ref "F3")
 				(pin "1")
@@ -3180,6 +3834,54 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "J_BRIDGE1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J_TAP_FUSE_L1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_Shunt_L1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "Vbus_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "5")
+			(name "/VBAT_BUS_R")
+			(class "Default")
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "F10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "F7")
 				(pin "1")
 				(pintype "passive")
@@ -3195,20 +3897,14 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J11")
+				(ref "J_BRIDGE1")
 				(pin "1")
 				(pinfunction "Pin_1_1")
 				(pintype "passive")
 			)
 			(node
-				(ref "J12")
+				(ref "J_TAP_FUSE_R1")
 				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R1")
-				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -3217,20 +3913,9 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R_Shunt_L1")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "R_Shunt_R1")
 				(pin "2")
 				(pintype "passive")
-			)
-			(node
-				(ref "U2")
-				(pin "8")
-				(pinfunction "Vbus_8")
-				(pintype "input")
 			)
 			(node
 				(ref "U4")
@@ -3240,9 +3925,76 @@
 			)
 		)
 		(net
-			(code "5")
+			(code "6")
+			(name "ADC_TEMP_L")
+			(class "Default")
+			(node
+				(ref "ADC_TEMP_L1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J_TELEM1")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_TEMP_L1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "ADC_TEMP_R")
+			(class "Default")
+			(node
+				(ref "ADC_TEMP_R1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J_TELEM1")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_TEMP_R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
 			(name "ADC_VOLTAGE_L")
 			(class "Default")
+			(node
+				(ref "C_ADC_L1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J_TELEM1")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
 			(node
 				(ref "R1")
 				(pin "1")
@@ -3261,9 +4013,20 @@
 			)
 		)
 		(net
-			(code "6")
+			(code "9")
 			(name "ADC_VOLTAGE_R")
 			(class "Default")
+			(node
+				(ref "C_ADC_R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J_TELEM1")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
 			(node
 				(ref "R3")
 				(pin "2")
@@ -3282,9 +4045,21 @@
 			)
 		)
 		(net
-			(code "7")
+			(code "10")
 			(name "GND")
 			(class "Default")
+			(node
+				(ref "ADC_TEMP_L1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "ADC_TEMP_R1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
 			(node
 				(ref "C10")
 				(pin "1")
@@ -3341,9 +4116,19 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C_ADC_L1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_ADC_R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "D1")
-				(pin "2")
-				(pinfunction "A2_2")
+				(pin "1")
+				(pinfunction "A1_1")
 				(pintype "passive")
 			)
 			(node
@@ -3419,15 +4204,9 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J_TEMP_L1")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J_TEMP_R1")
-				(pin "1")
-				(pinfunction "Pin_1_1")
+				(ref "J_TELEM1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
@@ -3472,41 +4251,7 @@
 			)
 		)
 		(net
-			(code "8")
-			(name "J_TEMP_L")
-			(class "Default")
-			(node
-				(ref "J_TEMP_L1")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP1")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "9")
-			(name "J_TEMP_R")
-			(class "Default")
-			(node
-				(ref "J_TEMP_R1")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP2")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "10")
+			(code "11")
 			(name "Net-(F_BAT_L1-Pad2)")
 			(class "Default")
 			(node
@@ -3521,7 +4266,7 @@
 			)
 		)
 		(net
-			(code "11")
+			(code "12")
 			(name "Net-(F_BAT_R1-Pad2)")
 			(class "Default")
 			(node
@@ -3536,7 +4281,7 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "13")
 			(name "Net-(J1-Pin_1)")
 			(class "Default")
 			(node
@@ -3557,7 +4302,7 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "14")
 			(name "Net-(J2-Pin_1)")
 			(class "Default")
 			(node
@@ -3578,7 +4323,7 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "15")
 			(name "Net-(J3-Pin_1)")
 			(class "Default")
 			(node
@@ -3599,7 +4344,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "16")
 			(name "Net-(J4-Pin_1)")
 			(class "Default")
 			(node
@@ -3620,7 +4365,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "17")
 			(name "Net-(J7-Pin_1)")
 			(class "Default")
 			(node
@@ -3641,7 +4386,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "18")
 			(name "Net-(J8-Pin_1)")
 			(class "Default")
 			(node
@@ -3662,7 +4407,7 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "19")
 			(name "Net-(J9-Pin_1)")
 			(class "Default")
 			(node
@@ -3683,7 +4428,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "20")
 			(name "Net-(J10-Pin_1)")
 			(class "Default")
 			(node
@@ -3704,7 +4449,39 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "21")
+			(name "Net-(J11-Pin_1)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J_TAP_FUSE_R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(J12-Pin_1)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J_TAP_FUSE_L1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
 			(name "Net-(J_BAT_L1-Pin_1)")
 			(class "Default")
 			(node
@@ -3720,7 +4497,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "24")
 			(name "Net-(J_BAT_R1-Pin_1)")
 			(class "Default")
 			(node
@@ -3736,7 +4513,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "25")
 			(name "Net-(U2-Vin+)")
 			(class "Default")
 			(node
@@ -3752,7 +4529,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "26")
 			(name "Net-(U2-Vin-)")
 			(class "Default")
 			(node
@@ -3768,7 +4545,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "27")
 			(name "Net-(U4-Vin+)")
 			(class "Default")
 			(node
@@ -3784,7 +4561,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "28")
 			(name "Net-(U4-Vin-)")
 			(class "Default")
 			(node
@@ -3800,7 +4577,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "29")
 			(name "unconnected-(U2-~{Alert}-Pad3)")
 			(class "Default")
 			(node
@@ -3811,7 +4588,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "30")
 			(name "unconnected-(U4-~{Alert}-Pad3)")
 			(class "Default")
 			(node
