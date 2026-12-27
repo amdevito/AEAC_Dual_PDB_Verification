@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/a.m.devito/Sync/ACTIVE/_1_YORKU/2026_2027/Semester1/spaceZ/schematic/schematicDesigns/AEAC_Dual_PDB/AEAC_Dual_PDB_1.2.kicad_sch")
-		(date "2026-12-27T12:24:46")
+		(date "2026-12-27T13:57:41")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -164,7 +164,7 @@
 		)
 		(comp
 			(ref "C3")
-			(value "C")
+			(value "10µF")
 			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
@@ -218,7 +218,7 @@
 		)
 		(comp
 			(ref "C4")
-			(value "C")
+			(value "10µF")
 			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
@@ -272,7 +272,7 @@
 		)
 		(comp
 			(ref "C5")
-			(value "C")
+			(value "10µF")
 			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
@@ -326,7 +326,7 @@
 		)
 		(comp
 			(ref "C6")
-			(value "C")
+			(value "10µF")
 			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
@@ -380,7 +380,7 @@
 		)
 		(comp
 			(ref "C7")
-			(value "C")
+			(value "10µF")
 			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
@@ -434,7 +434,7 @@
 		)
 		(comp
 			(ref "C10")
-			(value "C")
+			(value "10µF")
 			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
@@ -488,7 +488,7 @@
 		)
 		(comp
 			(ref "C11")
-			(value "C")
+			(value "10µF")
 			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
@@ -542,7 +542,7 @@
 		)
 		(comp
 			(ref "C12")
-			(value "C")
+			(value "10µF")
 			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
@@ -596,7 +596,7 @@
 		)
 		(comp
 			(ref "C13")
-			(value "C")
+			(value "10µF")
 			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
@@ -650,7 +650,7 @@
 		)
 		(comp
 			(ref "C14")
-			(value "C")
+			(value "10µF")
 			(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
@@ -706,7 +706,7 @@
 			(ref "C15")
 			(value "470µF")
 			(footprint "Capacitor_THT:C_Radial_D10.0mm_H12.5mm_P5.00mm")
-			(description "Polarized capacitor")
+			(description "Polarized capacitor - ≥35–50 V low ESR ripple rated")
 			(fields
 				(field
 					(name "Footprint") "Capacitor_THT:C_Radial_D10.0mm_H12.5mm_P5.00mm")
@@ -714,7 +714,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Polarized capacitor")
+					(name "Description") "Polarized capacitor - ≥35–50 V low ESR ripple rated")
 			)
 			(libsource
 				(lib "Device")
@@ -866,17 +866,17 @@
 		)
 		(comp
 			(ref "D1")
-			(value "D_TVS")
-			(footprint "Diode_SMD:D_SMA")
-			(description "Bidirectional transient-voltage-suppression diode")
+			(value "D_TVS_Bidirectional_28V")
+			(footprint "Diode_SMD:D_SMC")
+			(description "Bidirectional transient-voltage-suppression diode - (SMC is the large high-surge bidirectional TVS package suitable for the 22.2 V / 25.2 V max bus.)")
 			(fields
 				(field
-					(name "Footprint") "Diode_SMD:D_SMA")
+					(name "Footprint") "Diode_SMD:D_SMC")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Bidirectional transient-voltage-suppression diode")
+					(name "Description") "Bidirectional transient-voltage-suppression diode - (SMC is the large high-surge bidirectional TVS package suitable for the 22.2 V / 25.2 V max bus.)")
 			)
 			(libsource
 				(lib "Device")
@@ -1682,9 +1682,6 @@
 			(description "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			(fields
 				(field
-					(name "Field5")
-				)
-				(field
 					(name "Footprint") "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
 				(field
 					(name "Datasheet") "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
@@ -1695,10 +1692,6 @@
 				(lib "Connector_Generic")
 				(part "Conn_01x02")
 				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
-			)
-			(property
-				(name "Field5")
-				(value "")
 			)
 			(property
 				(name "Sheetname")
