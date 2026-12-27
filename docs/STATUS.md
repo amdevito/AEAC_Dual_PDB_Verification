@@ -35,7 +35,7 @@ Latest commit: 997a106
 4. Custom footprints in AEAC_PDB.pretty: PAD_BAT_8AWG (J_BAT_L/R), PAD_FUSE_LUG (F_BAT_L/R), PAD_BRIDGE_10AWG (J_BRIDGE1)
 5. BOM PNs pending: D1 TVS (SMC 28–33 V bidir), 10 µF 50 V X7R 0805, C15 470 µF ≥35–50 V low ESR, 5 A slow-blow 1206, 200 A inline fuse, NTC, headers
 
-## Phase 3 Calculations (in progress with teammate)
+## Phase 3 Calculations (in progress)
 - G v = i nodal solver, R_shunt = 0.0002 Ω; battery R_int, fuse/connector/wire, 10 AWG bridge ~0.8 mΩ
 - Cases: 29.6 A/side free-air; 35.5 A/side coaxial; mismatch 0.3 V / 1.0 V; failover 71 A; 160 A/side max; 240 A pack burst
 - Checks: drop ≤0.5 V cont / ≤1.0 V peak; shunt 32 mV@160A / 48 mV@240A vs ±81.92 mV (clip 409.6 A); shunt P 5.12 W@160A (43%), 11.52 W@240A (96% burst only; terminal ≈102.8 °C max on 1% derating, ≈140 °C allowed at 160A); 10 AWG bridge drop/ampacity
