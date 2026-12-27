@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/a.m.devito/Sync/ACTIVE/_1_YORKU/2026_2027/Semester1/spaceZ/schematic/schematicDesigns/AEAC_Dual_PDB/AEAC_Dual_PDB_1.2.kicad_sch")
-		(date "2026-12-26T12:22:13")
+		(date "2026-12-27T12:24:46")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -1460,17 +1460,17 @@
 		)
 		(comp
 			(ref "J1")
-			(value "Conn_01x02")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
-			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(value "XT60PW-M")
+			(footprint "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
+			(datasheet "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
+			(description "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
 				(field
-					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+					(name "Description") "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			)
 			(libsource
 				(lib "Connector_Generic")
@@ -1514,17 +1514,17 @@
 		)
 		(comp
 			(ref "J2")
-			(value "Conn_01x02")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
-			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(value "XT60PW-M")
+			(footprint "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
+			(datasheet "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
+			(description "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
 				(field
-					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+					(name "Description") "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			)
 			(libsource
 				(lib "Connector_Generic")
@@ -1568,17 +1568,17 @@
 		)
 		(comp
 			(ref "J3")
-			(value "Conn_01x02")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
-			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(value "XT60PW-M")
+			(footprint "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
+			(datasheet "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
+			(description "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
 				(field
-					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+					(name "Description") "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			)
 			(libsource
 				(lib "Connector_Generic")
@@ -1622,17 +1622,17 @@
 		)
 		(comp
 			(ref "J4")
-			(value "Conn_01x02")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
-			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(value "XT60PW-M")
+			(footprint "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
+			(datasheet "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
+			(description "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
 				(field
-					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+					(name "Description") "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			)
 			(libsource
 				(lib "Connector_Generic")
@@ -1676,22 +1676,29 @@
 		)
 		(comp
 			(ref "J7")
-			(value "Conn_01x02")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
-			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(value "XT60PW-M")
+			(footprint "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
+			(datasheet "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
+			(description "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
-				(field
-					(name "Datasheet")
+					(name "Field5")
 				)
 				(field
-					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+					(name "Footprint") "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
+				(field
+					(name "Datasheet") "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
+				(field
+					(name "Description") "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			)
 			(libsource
 				(lib "Connector_Generic")
 				(part "Conn_01x02")
 				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Field5")
+				(value "")
 			)
 			(property
 				(name "Sheetname")
@@ -1730,17 +1737,17 @@
 		)
 		(comp
 			(ref "J8")
-			(value "Conn_01x02")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
-			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(value "XT60PW-M")
+			(footprint "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
+			(datasheet "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
+			(description "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
 				(field
-					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+					(name "Description") "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			)
 			(libsource
 				(lib "Connector_Generic")
@@ -1784,17 +1791,17 @@
 		)
 		(comp
 			(ref "J9")
-			(value "Conn_01x02")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
-			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(value "XT60PW-M")
+			(footprint "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
+			(datasheet "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
+			(description "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
 				(field
-					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+					(name "Description") "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			)
 			(libsource
 				(lib "Connector_Generic")
@@ -1838,17 +1845,17 @@
 		)
 		(comp
 			(ref "J10")
-			(value "Conn_01x02")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
-			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(value "XT60PW-M")
+			(footprint "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
+			(datasheet "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
+			(description "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.btlo.com/pdf/09025/XT60PW-M.pdf")
 				(field
-					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+					(name "Description") "AMASS XT60 PCB male, 30A cont / 60A peak (ESC branch)")
 			)
 			(libsource
 				(lib "Connector_Generic")
@@ -2054,17 +2061,17 @@
 		)
 		(comp
 			(ref "J_BAT_L1")
-			(value "Battery Left (XT90-S / 8 AWG)")
+			(value "QS8-S Anti-Spark (PTK5070)")
 			(footprint "Connector_AMASS:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal")
-			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(datasheet "https://www.greathobbies.com/productinfo/?prod_id=PTK5070")
+			(description "QS8-S anti-spark battery input (wire-solder; custom 8 AWG pad footprint pending)")
 			(fields
 				(field
 					(name "Footprint") "Connector_AMASS:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.greathobbies.com/productinfo/?prod_id=PTK5070")
 				(field
-					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+					(name "Description") "QS8-S anti-spark battery input (wire-solder; custom 8 AWG pad footprint pending)")
 			)
 			(libsource
 				(lib "Connector_Generic")
@@ -2108,17 +2115,17 @@
 		)
 		(comp
 			(ref "J_BAT_R1")
-			(value "Battery Right (XT90-S / 8 AWG)")
+			(value "QS8-S Anti-Spark (PTK5070)")
 			(footprint "Connector_AMASS:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal")
-			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(datasheet "https://www.greathobbies.com/productinfo/?prod_id=PTK5070")
+			(description "QS8-S anti-spark battery input (wire-solder; custom 8 AWG pad footprint pending)")
 			(fields
 				(field
 					(name "Footprint") "Connector_AMASS:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.greathobbies.com/productinfo/?prod_id=PTK5070")
 				(field
-					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+					(name "Description") "QS8-S anti-spark battery input (wire-solder; custom 8 AWG pad footprint pending)")
 			)
 			(libsource
 				(lib "Connector_Generic")
@@ -4318,11 +4325,11 @@
 		)
 		(net
 			(code "11")
-			(name "Net-(F_BAT_L1-Pad2)")
+			(name "Net-(F_BAT_L1-Pad1)")
 			(class "Default")
 			(node
 				(ref "F_BAT_L1")
-				(pin "2")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -4333,11 +4340,11 @@
 		)
 		(net
 			(code "12")
-			(name "Net-(F_BAT_R1-Pad2)")
+			(name "Net-(F_BAT_R1-Pad1)")
 			(class "Default")
 			(node
 				(ref "F_BAT_R1")
-				(pin "2")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -4552,7 +4559,7 @@
 			(class "Default")
 			(node
 				(ref "F_BAT_L1")
-				(pin "1")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -4568,7 +4575,7 @@
 			(class "Default")
 			(node
 				(ref "F_BAT_R1")
-				(pin "1")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
