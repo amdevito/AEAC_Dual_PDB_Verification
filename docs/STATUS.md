@@ -1,3 +1,10 @@
+# PDB Verification Status — AEAC 2027 Dual PDB
+
+> **Rev 1.3 superseded by Shoh review 28 Dec 2026; Rev 1.4 changes in tracker.**
+> Updated baseline: 2 × 6S4P Tenpower 60XG, 24 Ah/pack, 22.2 V nominal → **533 Wh/pack, 1,066 Wh total** (convention changed from 21.6 V / 518.4 Wh to align with proposal).
+> Open issues & Shoh review items: `tracker/PDB_Verification_Tracker.xlsx` → `4_Issue_Log` (IDs 13–28) and `1_Component_Audit` (RE-VERIFY/OPEN rows).
+> Next: apply Rev 1.4 schematic fixes (polarity, GND bridge, TVS, caps, fuses, ESC pads, Pixhawk 3.3V/I2C ADC), strict ERC 0/0, fresh netlist, then nodal solver.
+
 # AEAC 2027 Dual PDB — Rev 1.3 Verification Status
 Date: 2026-12-27
 Repo: https://github.com/amdevito/AEAC_Dual_PDB_Verification (Private)
