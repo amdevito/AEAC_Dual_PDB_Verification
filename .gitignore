@@ -13,3 +13,12 @@ fp-info-cache
 # Number/Excel temp files
 ~$*
 
+
+# KiCad local history / locks / temp exports
+.history/
+*.lck
+~*.lck
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.rtf
