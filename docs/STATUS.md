@@ -55,3 +55,9 @@ Latest commit: 997a106
 - Pixhawk 6C internal I²C pull-ups?
 - Include 60 A ESC branch fuses (yes/no)?
 - BOM sourcing assignments
+
+## Rev 2.0 checkpoint (2027-01-02)
+- Added J_BRIDGE_GND1 (PGND_L/PGND_R split, AEAC_PDB:PAD_BRIDGE_10AWG).
+- Added J_BRIDGE_3V3 (+3V3_L/+3V3_R split, 2.54 mm header).
+- Assigned PAD_BRIDGE_10AWG to J_BRIDGE1 and J_BRIDGE_GND1.
+- ERC: 0 errors, 0 warnings; netlist: AEAC_Dual_PDB_2.0.net.
